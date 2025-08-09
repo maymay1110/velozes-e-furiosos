@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velozes e Furiosos - Fanpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #121212;
+      color: #eee;
+      line-height: 1.6;
+      transition: background-color 0.3s, color 0.3s, font-size 0.3s;
+    }
+    header {
+      background-color: #491210;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      background-color: #1e1e1e;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      color: #581d1b;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.7);
+    }
+    footer {
+      background-color: #1e1e1e;
+      text-align: center;
+      color: #aaa;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+
+    /* Aba de acessibilidade fixa */
+    #acessibilidade {
+      position: fixed;
+      top: 50%;
+      right: 0;
+      background: #180101;
+      color: white;
+      padding: 10px;
+      border-radius: 8px 0 0 8px;
+      transform: translateY(-50%);
+      z-index: 1000;
+      width: 200px;
+      font-size: 14px;
+    }
+    #acessibilidade h3 {
+      margin-top: 0;
+      font-size: 1.2rem;
+    }
+    #acessibilidade button {
+      display: block;
+      width: 100%;
+      margin: 5px 0;
+      padding: 8px;
+      border: none;
+      background: #490808;
+      color: rgb(241, 231, 231);
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background-color 0.3s;
+    }
+    #acessibilidade button:hover {
+      background: #2b0101;
+    }
+
+    /* Modos de acessibilidade */
+    .fonte-grande {
+      font-size: 1.3rem !important;
+    }
+    .alto-contraste {
+      background-color: black !important;
+      color: yellow !important;
+    }
+    .modo-leitura p {
+      line-height: 2 !important;
+      max-width: 700px;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Velozes e Furiosos</h1>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#filmes">Filmes</a>
+  <a href="#personagens">Personagens</a>
+  <a href="#galeria">Galeria</a>
+</nav>
+
+<main>
+  <section id="sobre">
+    <h2>Sobre a franquia</h2>
+    <p>
+      Velozes e Furiosos é uma franquia de filmes de ação focada em corridas de rua, carros potentes e muita adrenalina. Começou em 2001 e é conhecida por cenas de perseguição, amizade entre os personagens e enredos que misturam crime, família e emoção.
+
+A saga acompanha o ex-policial Brian O'Conner e o especialista em corridas Dominic Toretto, que formam uma equipe para enfrentar criminosos, participar de corridas ilegais e viver situações perigosas.
+
+Com o passar dos filmes, a série cresceu, incluindo espionagem, missões globais e muita ação — tudo com carros impressionantes e acrobacias incríveis.
+    </p>
+    <img src="img1.jpeg" alt="Logo Velozes e Furiosos" />
+    <img src="img3.jpeg" alt="Cena dos filmes Velozes e Furiosos" />
+  </section>
+
+  <section id="acidente">
+    <h2>A Tragédia que Abalou Velozes e Furiosos</h2>
+    <p>
+      Paul Walker, que interpretava Brian O’Conner em Velozes e Furiosos, morreu em um acidente de carro em novembro de 2013. Ele estava como passageiro quando o carro perdeu o controle, bateu e pegou fogo. O acidente também matou o motorista, Roger Rodas. A morte de Paul impactou fãs e a produção do filme, que fez uma homenagem a ele. Walker é lembrado pelo talento e pelo seu trabalho fora das telas.
+    </p>
+    <img src="img5brian.jpeg" alt="Paul Walker" />
+    <img src="img6acidente.jpeg" alt="Acidente de carro de Paul Walker" />
+  </section>
+
+  <section id="filmes">
+    <h2>Todos os filmes</h2>
+    <ul>
+      <li>Velozes e Furiosos (2001)</li>                         
+      <li>Mais Velozes e Mais Furiosos 2 (2003)</li>
+      <li>Velozes e Furiosos: Desafio em Tóquio (2006)</li>
+      <li>Velozes e Furiosos 4 (2009)</li>
+      <li>Velozes e Furiosos 5: Operação Rio (2011)</li>
+      <li>Velozes e Furiosos 6 (2013)</li>
+      <li>Velozes e Furiosos 7 (2015)</li>
+      <li>Velozes e Furiosos 8 (2017)</li>
+      <li>Velozes e Furiosos 9 (2021)</li>
+      <li>Velozes e Furiosos 10 (2023)</li>
+    </ul>
+  </section>
+
+  <section id="personagens">
+    <h2>Família/Equipe</h2>
+    <ul>
+      <li>Dominic Toretto</li>
+      <li>Brian O'Conner</li>
+      <li>Letty Ortiz</li>
+      <li>Mia Toretto</li>
+      <li>Tej</li>
+      <li>Han Lue</li>
+      <li>Gisele Harabo</li>
+      <li>Rico</li>
+      <li>Tego</li>
+      <li>Roman Pearce</li>
+    </ul>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria</h2>
+    <img src="img4.jpeg" alt="Pôster do filme Velozes e Furiosos 7" />
+    <img src="img7.jpeg" alt="Cena do filme Velozes e Furiosos" />
+    <img src="img8.jpeg" alt="Cena do filme Velozes e Furiosos" />
+    <img src="img9.jpeg" alt="Cena do filme Velozes e Furiosos" />
+    <img src="img10.jpeg" alt="Cena do filme Velozes e Furiosos" />
+    <img src="img11.jpeg" alt="Cena do filme Velozes e Furiosos" />
+  </section>
+</main>
+
+<!-- Aba de acessibilidade -->
+<div id="acessibilidade" role="complementary" aria-label="Ferramentas de acessibilidade">
+  <h3>Acessibilidade</h3>
+  <button onclick="toggleFonte()">Aumentar Fonte</button>
+  <button onclick="toggleContraste()">Alto Contraste</button>
+  <button onclick="toggleLeitura()">Modo Leitura</button>
+  <button onclick="resetAcessibilidade()">Resetar</button>
+</div>
+
+<footer>
+  <p>© 2025 - Fanpage Velozes e Furiosos | Desenvolvido por Maysa Cabral</p>
+</footer>
+
+<script>
+  function toggleFonte() {
+    document.body.classList.toggle('fonte-grande');
+  }
+
+  function toggleContraste() {
+    document.body.classList.toggle('alto-contraste');
+  }
+
+  function toggleLeitura() {
+    document.body.classList.toggle('modo-leitura');
+  }
+
+  function resetAcessibilidade() {
+    document.body.classList.remove('fonte-grande', 'alto-contraste', 'modo-leitura');
+  }
+</script>
+
+</body>
+</html>
